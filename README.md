@@ -1,4 +1,3 @@
-::: {align="center"}
 # Muhammad Nader
 
 **Software Developer · Systems Enthusiast · Open-Source Builder**
@@ -72,6 +71,4 @@ technology by building it.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
 **Open source · User control · Interoperability · Learning by building**
-:::
