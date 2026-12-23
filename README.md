@@ -17,9 +17,6 @@ version, investigate what happens underneath, and improve it through
 testing and iteration.
 
 ## Things I'm Building
-
-  -------------------------------------------------------------------------------------------------
-  Project                                                       What it is
   ------------------------------------------------------------- -----------------------------------
   [ndrOS](https://github.com/muhammodnader-design/ndrOS)        An experimental operating system
                                                                 exploring kernel development, boot
