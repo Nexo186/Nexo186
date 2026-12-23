@@ -3,8 +3,6 @@
 **Software Developer · Systems Enthusiast · Open-Source Builder**
 
 *Building things to understand how they work.*
-:::
-
 ------------------------------------------------------------------------
 
 ## About
